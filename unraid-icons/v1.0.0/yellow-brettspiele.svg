@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title description">
+  <title id="title">Brettspiele</title>
+  <desc id="description">Ein Würfel hüpft sanft neben einer Brettspielfigur.</desc>
+  <defs>
+    <linearGradient id="yellow" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#ffcf34"/>
+      <stop offset="1" stop-color="#ffc522"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .die {
+      transform-origin: 48px 65px;
+      animation: roll 4.2s ease-in-out infinite;
+    }
+    .meeple {
+      transform-origin: 86px 104px;
+      animation: nudge 4.2s ease-in-out infinite;
+    }
+    @keyframes roll {
+      0%, 18%, 72%, 100% { transform: translateY(0) rotate(0); }
+      40% { transform: translateY(-6px) rotate(11deg); }
+      57% { transform: translateY(-1px) rotate(4deg); }
+    }
+    @keyframes nudge {
+      0%, 43%, 84%, 100% { transform: rotate(0); }
+      65% { transform: rotate(5deg); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .die, .meeple { animation: none; }
+    }
+  </style>
+  <rect width="128" height="128" rx="17" fill="url(#yellow)"/>
+  <g class="die">
+    <g transform="rotate(-13 48 65)">
+      <rect x="21" y="37" width="54" height="54" rx="11" fill="#075474" stroke="#075474" stroke-width="6"/>
+      <rect x="21" y="34" width="54" height="54" rx="11" fill="#fff9e4" stroke="#075474" stroke-width="6"/>
+      <g fill="#075474">
+        <circle cx="35" cy="48" r="4"/>
+        <circle cx="61" cy="48" r="4"/>
+        <circle cx="48" cy="61" r="4"/>
+        <circle cx="35" cy="74" r="4"/>
+        <circle cx="61" cy="74" r="4"/>
+      </g>
+    </g>
+  </g>
+  <g class="meeple">
+    <path d="M77 61a12 12 0 1 1 17 0l4 3 13 9a5.5 5.5 0 0 1-4 10l-10-2 7 20a5 5 0 0 1-5 7H73a5 5 0 0 1-5-7l7-20-10 2a5.5 5.5 0 0 1-4-10l13-9Z"
+          fill="#075474" stroke="#ffca2a" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M81 51a5 5 0 0 1 5-5" fill="none" stroke="#bce9f5" stroke-width="2.6" stroke-linecap="round"/>
+  </g>
+</svg>
