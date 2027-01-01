@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title description">
+  <title id="title">Shopping</title>
+  <desc id="description">Ein Paket senkt sich in einen Einkaufswagen.</desc>
+  <defs>
+    <linearGradient id="yellow" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#ffcf34"/>
+      <stop offset="1" stop-color="#ffc522"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .parcel {
+      transform-origin: 73px 51px;
+      animation: settle 4s ease-in-out infinite;
+    }
+    @keyframes settle {
+      0%, 14%, 72%, 100% { transform: translateY(0px) rotate(0deg); }
+      36% { transform: translateY(-8px) rotate(-7deg); }
+      54% { transform: translateY(0px) rotate(2deg); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .motion { animation: none; }
+    }
+  </style>
+  <rect width="128" height="128" rx="17" fill="url(#yellow)"/>
+  <g class="motion parcel">
+    <rect x="56" y="31" width="35" height="33" rx="4" fill="#fff9e4" stroke="#075474" stroke-width="5"/>
+    <path d="M70 33h8v13h-8z" fill="#e35a22"/>
+  </g>
+  <path d="M32 54h78l-10 29a4 4 0 0 1-4 3H44z" fill="#075474" stroke="#075474" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M17 37h12l15 49-3 5a4 4 0 0 0 3 6h52" fill="none" stroke="#075474" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m50 65 3 10m12-10 2 10m13-10-2 10m16-10-3 10" fill="none" stroke="#fff9e4" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#bce9f5" stroke="#075474" stroke-width="4.5">
+    <circle cx="53" cy="105" r="6"/>
+    <circle cx="89" cy="105" r="6"/>
+  </g>
+</svg>

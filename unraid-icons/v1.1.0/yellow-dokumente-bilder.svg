@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title description">
+  <title id="title">Dokumente und Bilder</title>
+  <desc id="description">Ein Landschaftsfoto hebt sich vor einem Dokument mit geknickter Ecke.</desc>
+  <defs>
+    <linearGradient id="yellow" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#ffcf34"/>
+      <stop offset="1" stop-color="#ffc522"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .photo {
+      transform-origin: 81px 79px;
+      animation: lift 4.3s ease-in-out infinite;
+    }
+    @keyframes lift {
+      0%, 16%, 78%, 100% { transform: translateY(0px) rotate(0deg); }
+      45% { transform: translateY(-6px) rotate(5deg); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .motion { animation: none; }
+    }
+  </style>
+  <rect width="128" height="128" rx="17" fill="url(#yellow)"/>
+  <path d="M26 18h37l19 19v62a6 6 0 0 1-6 6H26a6 6 0 0 1-6-6V24a6 6 0 0 1 6-6z"
+        fill="#fff9e4" stroke="#075474" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M63 19v18h18" fill="#bce9f5" stroke="#075474" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M32 46h24m-24 13h16m-16 13h11m-11 13h9" fill="none" stroke="#075474" stroke-width="4" stroke-linecap="round"/>
+  <g class="motion photo">
+    <rect x="49" y="54" width="62" height="51" rx="6" fill="#fff9e4" stroke="#ffca2a" stroke-width="10"/>
+    <rect x="49" y="54" width="62" height="51" rx="6" fill="#bce9f5" stroke="#075474" stroke-width="6"/>
+    <circle cx="94" cy="68" r="6.5" fill="#ffc522" stroke="#075474" stroke-width="1.8"/>
+    <path d="m54 96 16-21 13 13 7-8 16 16v4H54z" fill="#075474"/>
+    <path d="m64 83 6-8 8 8h-7l-4 3z" fill="#fff9e4"/>
+  </g>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title description">
+  <title id="title">Statistik und Diagnose</title>
+  <desc id="description">Eine Lupe mit Pulslinie bewegt sich über einem Balkendiagramm.</desc>
+  <defs>
+    <linearGradient id="yellow" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#ffcf34"/>
+      <stop offset="1" stop-color="#ffc522"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .scope { animation: scan 4.2s ease-in-out infinite; }
+    @keyframes scan {
+      0%, 15%, 85%, 100% { transform: translateX(0px); }
+      46% { transform: translate(-7px, -4px); }
+      65% { transform: translate(-3px, -2px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .motion { animation: none; }
+    }
+  </style>
+  <rect width="128" height="128" rx="17" fill="url(#yellow)"/>
+  <rect x="16" y="22" width="96" height="79" rx="10" fill="#075474"/>
+  <rect x="24" y="30" width="80" height="63" rx="4" fill="#fff9e4"/>
+  <path d="M31 83h58" stroke="#075474" stroke-width="3.5" stroke-linecap="round"/>
+  <g fill="#075474">
+    <rect x="34" y="62" width="10" height="21" rx="2.5"/>
+    <rect x="50" y="51" width="10" height="32" rx="2.5"/>
+    <rect x="66" y="39" width="10" height="44" rx="2.5"/>
+  </g>
+  <g class="motion scope">
+    <path d="m99 87 14 15" stroke="#ffca2a" stroke-width="13" stroke-linecap="round"/>
+    <path d="m99 87 14 15" stroke="#075474" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="89" cy="76" r="17" fill="#bce9f5" stroke="#075474" stroke-width="4.5"/>
+    <path d="M78 77h5l4-7 4 12 4-5h5" fill="none" stroke="#075474" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
